@@ -1,5 +1,3 @@
-Specify field configuration for your create and edit actions.
-
 ## Text
 ```php
 $set->text('name')->rules('required')->translatable();
