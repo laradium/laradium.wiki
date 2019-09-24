@@ -5,7 +5,7 @@ Laradium provides a custom command to help you quickly create new Laradium resou
 php artisan laradium:resource Task
 ```
 
-This will create a new resource under `App\Laradium\Resource`:
+This will create a new resource under `App\Laradium\Resources`:
 
 ```php
 <?php
