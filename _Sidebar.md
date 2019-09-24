@@ -6,7 +6,7 @@
 * [Contributing](#)
 
 ### Resources
-* [Introduction](#)
+* [Introduction](https://github.com/laradium/laradium/wiki/Introduction-%7C-Resources)
 * [Usage](https://github.com/laradium/laradium/wiki/Usage)
 * [Examples](#)
     * [Input Fields](https://github.com/laradium/laradium/wiki/Input-Fields)
