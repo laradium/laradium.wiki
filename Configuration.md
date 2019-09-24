@@ -1,11 +1,11 @@
 Default configuration can be changed in `config/laradium.php`
 
-Maximum file upload size
+**Maximum file upload size**
 ```php
 'file_size' => '2048'
 ```
 
-Admin credentials
+**Admin credentials**
 ```php
 'user'      => [
     'email'    => 'admin@netcore.lv',
