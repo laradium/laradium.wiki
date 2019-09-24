@@ -16,7 +16,7 @@
     * [Custom Routes](https://github.com/laradium/laradium/wiki/Custom-Routes)
 
 ### Tables
-* [Introduction](#)
+* [Introduction](https://github.com/laradium/laradium/wiki/Introduction-%7C-Tables)
 * [Usage](#)
 * [Examples](https://github.com/laradium/laradium/wiki/Examples)
 
