@@ -18,7 +18,7 @@
 ### Tables
 * [Introduction](#)
 * [Usage](#)
-* [Examples](#)
+* [Examples](https://github.com/laradium/laradium/wiki/Examples)
 
 ### Advanced
 * [Interface Builder](#)
