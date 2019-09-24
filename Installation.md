@@ -39,7 +39,7 @@ Directory structure should look like this:
 You should be up and running.
 
 ## Access
-**Admin panel**: 
+**Admin panel url:** 
 
     http://your-domain.com/admin
 
