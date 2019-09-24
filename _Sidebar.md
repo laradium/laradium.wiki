@@ -13,7 +13,7 @@
     * [Input Fields with Relations](https://github.com/laradium/laradium/wiki/Input-Fields-with-Relations)
     * [Other](https://github.com/laradium/laradium/wiki/Other)
     * [Available Methods for Fields](https://github.com/laradium/laradium/wiki/Available-Methods-for-Fields)
-    * [Custom Routes](#)
+    * [Custom Routes](https://github.com/laradium/laradium/wiki/Custom-Routes)
 
 ### Tables
 * [Introduction](#)
