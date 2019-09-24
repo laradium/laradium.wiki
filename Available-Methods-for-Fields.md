@@ -1,7 +1,7 @@
 ## `attr()` 
 Pass an array of html attributes to add to the field
 ```php
-$set->text('field')->attr([
+$set->text('username')->attr([
     'required' => 'required'
 ]);
 ```
@@ -9,11 +9,11 @@ $set->text('field')->attr([
 ## `col()`
 Change the layout of the fields in form using Bootstrap column layout.
 ```php
-$set->text('field-1')->col(4, 'lg'); 
-$set->text('field-2')->col(8, 'lg');
+$set->text('name')->col(4, 'lg'); 
+$set->text('e-mail')->col(8, 'lg');
 
 // Default type is - md, so you only need to specify the col value
-$set->text('field')->col(6);
+$set->text('username')->col(6);
 ```
 
 ## `options()`
@@ -29,13 +29,13 @@ $set->select('languages')->options([
 ## `rules()`
 Specify validation rules for the field using [Laravel's validation rules](https://laravel.com/docs/5.8/validation#available-validation-rules).
 ```php
-$set->text('field')->rules('required|min:1|max:255');
+$set->text('name')->rules('required|min:1|max:255');
 ```
 
 ## `translatable()`
 Make field translatable
 ```php
-$set->text('field')->translatable();
+$set->text('occupation')->translatable();
 ```
 
 
