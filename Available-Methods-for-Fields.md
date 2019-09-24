@@ -7,10 +7,11 @@ $set->text('field')->attr([
 ```
 
 ## `col()`
-Change the layout of the fields in form using Bootstrap.
+Change the layout of the fields in form using Bootstrap column layout.
 ```php
 $set->text('field-1')->col(4, 'lg'); 
 $set->text('field-2')->col(8, 'lg');
+
 // Default type is - md, so you only need to specify the col value
 $set->text('field')->col(6);
 ```
