@@ -16,3 +16,6 @@ public function markAsPaid($id)
     //
 }
 ```
+
+***
+[Other Examples ➜](https://github.com/laradium/laradium/wiki/Other-Examples)
