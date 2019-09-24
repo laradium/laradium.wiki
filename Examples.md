@@ -1,5 +1,5 @@
 ## Add
-The `->add()` creates table columns and it takes in two arguments - a column name which corresponds to the resource model column and an optional column title.
+The `->add()` method creates table columns and it takes in two arguments - a column name which corresponds to the resource model column and an optional column title.
 ```php
 $column->add('email', 'User\'s email address');
 ```
