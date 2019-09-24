@@ -1,18 +1,23 @@
-Available fields for table columns:
-
 ## Add
+The `->add()` creates table columns and it takes in two arguments - a column name which corresponds to the resource model column and an optional column title.
 ```php
-$column->add('column_name', 'Column Title');
+$column->add('email', 'User\'s email address');
+```
+
+## Title
+A column title can also be specified with the `->title()` method.
+```
+$column->add('email')->title('User\'s email address');
 ```
 
 ## Editable
-Allows you to edit database column from index view
-```php
-$column->add('column_name', 'Column Title')->editable();
+The `->editable()` method allows users to edit column values directly from the table.
+```
+$column->add('title', 'Post Title')->editable();
 ```
 
 ## Modify
-Allows you to modify column data output
+Allows you to modify column data output.
 ```php
 $column->add('is_active', 'Is Record Visible?')
     ->modify(function ($item) {
@@ -20,24 +25,21 @@ $column->add('is_active', 'Is Record Visible?')
     });
 ```
 
-## Title
-```php
-$column->add('column_name')->title('Column title');
-```
-
 ## Translatable
+The `->translatable()` method allows users to add the same value in different languages.
 ```php
 $column->add('title')->translatable();
 ```
 
-NOTE: You need to specify additional method for Table relations(['translations']) to enable eager loading and improve performance.
+NOTE: You need to specify an additional method for Table relations(['translations']) to enable eager loading and improve performance.
 
 ***
 
 ## Available methods for Tables
 
 ## Actions
-create, edit, delete
+The `->actions()` method takes in an array of actions that are displayed as buttons in an action column.
+Available actions: `create`, `edit` and `delete`.
 ```php
 ->actions(['edit', 'delete'])
 ```
