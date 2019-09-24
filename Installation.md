@@ -1,0 +1,49 @@
+## For local development
+
+Add this to your project repositories list in `composer.json` file:
+
+```json
+"repositories": [
+    {
+        "type": "path",
+        "url": "../packages/laradium"
+    }
+]
+```
+
+Directory structure should look like this:
+```
+-Project
+-packages
+    --laradium
+    --laradium-content
+```
+
+## For global use
+
+Add this to your project repositories list in `composer.json` file:
+```json
+ "repositories": [
+        {
+            "type": "git",
+            "url": "https://github.com/laradium/laradium.git"
+        }
+    ]
+```
+1. Run `composer require laradium/laradium dev-master`
+2. Run `php artisan vendor:publish --tag=laradium`
+3. Configure `config/laradium.php` file with your preferences
+4. Comment out `Illuminate\Translation\TranslationServiceProvider::class` in `config/app.php` in order to enable translations
+5. Run `php artisan migrate`
+
+You should be up and running.
+
+## Access
+**Admin panel**: 
+
+    http://your-domain.com/admin
+
+**Default credentials** (can be changed in config file):
+
+    email:    admin@laradium.com
+    password: laradium2018
