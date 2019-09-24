@@ -46,3 +46,7 @@ $set->datetime('starts_at')->rules('date_format:Y-m-d H:i');
 ```php
 $set->color('color');
 ```
+
+
+***
+[Input Fields with Relations ➜](https://github.com/laradium/laradium/wiki/Input-Fields-with-Relations)
