@@ -46,6 +46,11 @@ $set->datetime('starts_at')->rules('date_format:Y-m-d H:i');
 ```php
 $set->color('color');
 ```
+## File
+For managing files we use the `https://github.com/czim/laravel-paperclip` package. You don't need to set it up individually because it comes with base package.
+```php
+$set->file('image');
+```
 
 ## Tab (Lets you group fields under tabs for better UI)
 
