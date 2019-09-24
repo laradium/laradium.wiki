@@ -1,7 +1,7 @@
 ### Getting started
 * [Introduction](https://github.com/laradium/laradium/wiki/Introduction)
 * [Installation](https://github.com/laradium/laradium/wiki/Installation)
-* [Configuration](#)
+* [Configuration](https://github.com/laradium/laradium/wiki/Configuration)
 * [Upgrade guide](#)
 * [Contributing](#)
 
