@@ -7,7 +7,7 @@
 
 ### Resources
 * [Introduction](#)
-* [Usage](#)
+* [Usage](https://github.com/laradium/laradium/wiki/Resources-%7C-Usage)
 * [Examples](#)
 
 ### Tables
