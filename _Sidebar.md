@@ -11,9 +11,9 @@
 * [Examples](#)
     * [Input Fields](https://github.com/laradium/laradium/wiki/Input-Fields)
     * [Input Fields with Relations](https://github.com/laradium/laradium/wiki/Input-Fields-with-Relations)
-    * [Other](https://github.com/laradium/laradium/wiki/Other)
     * [Available Methods for Fields](https://github.com/laradium/laradium/wiki/Available-Methods-for-Fields)
     * [Custom Routes](https://github.com/laradium/laradium/wiki/Custom-Routes)
+    * [Other](https://github.com/laradium/laradium/wiki/Other)
 
 ### Tables
 * [Introduction](https://github.com/laradium/laradium/wiki/Introduction-%7C-Tables)
