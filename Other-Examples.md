@@ -40,3 +40,6 @@ $set->tab('Items')->fields(function (FieldSet $set) {
     })->sortable('sequence_no');
 });
 ```
+
+***
+[Tables ➜](https://github.com/laradium/laradium/wiki/Introduction-%7C-Tables)
