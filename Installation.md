@@ -46,7 +46,7 @@ You should be up and running.
 **Default credentials** 
 (can be changed in `config/laradium.php`):
 
-    email:    admin@laradium.com
+       email: admin@laradium.com
     password: laradium2018
 
 
