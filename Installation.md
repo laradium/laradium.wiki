@@ -21,7 +21,7 @@ Directory structure should look like this:
 
 ## For global use
 
-Add this to your project repositories list in `composer.json` file:
+1. Add this to your project repositories list in `composer.json` file:
 ```json
  "repositories": [
         {
@@ -30,11 +30,11 @@ Add this to your project repositories list in `composer.json` file:
         }
     ]
 ```
-1. Run `composer require laradium/laradium dev-master`
-2. Run `php artisan vendor:publish --tag=laradium`
-3. Configure `config/laradium.php` file with your preferences
-4. Comment out `Illuminate\Translation\TranslationServiceProvider::class` in `config/app.php` in order to enable translations
-5. Run `php artisan migrate`
+2. Run `composer require laradium/laradium dev-master`
+3. Run `php artisan vendor:publish --tag=laradium`
+4. Configure `config/laradium.php` file with your preferences
+5. Comment out `Illuminate\Translation\TranslationServiceProvider::class` in `config/app.php` in order to enable translations
+6. Run `php artisan migrate`
 
 You should be up and running.
 
