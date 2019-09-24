@@ -48,3 +48,7 @@ You should be up and running.
 
     email:    admin@laradium.com
     password: laradium2018
+
+
+***
+[Configuration ➜](https://github.com/laradium/laradium/wiki/Configuration)
