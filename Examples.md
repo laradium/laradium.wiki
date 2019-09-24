@@ -19,7 +19,7 @@ $column->add('title', 'Post Title')->editable();
 ## Modify
 Allows you to modify column data output.
 ```php
-$column->add('is_active', 'Is Record Visible?')
+$column->add('is_active', 'Is Post Published?')
     ->modify(function ($item) {
         return $item->is_active ? 'Yes' : 'No';
     });
