@@ -7,7 +7,7 @@
 
 ### Resources
 * [Introduction](#)
-* [Usage](https://github.com/laradium/laradium/wiki/Resources-%7C-Usage)
+* [Usage](https://github.com/laradium/laradium/wiki/Usage)
 * [Examples](#)
     * [Input Fields](https://github.com/laradium/laradium/wiki/Input-Fields)
     * [Input Fields with Relations](https://github.com/laradium/laradium/wiki/Input-Fields-with-Relations)
