@@ -1,20 +1,20 @@
-Available fields for table columns
+Available fields for table columns:
 
 ## Add
 ```php
-$column->add('column_name_in_table', 'Nice column name');
+$column->add('column_name', 'Column Title');
 ```
 
 ## Editable
 Allows you to edit database column from index view
 ```php
-$column->add('column_name_in_table', 'Nice column name')->editable();
+$column->add('column_name', 'Column Title')->editable();
 ```
 
 ## Modify
 Allows you to modify column data output
 ```php
-$column->add('is_active', 'Is Visible?')
+$column->add('is_active', 'Is Record Visible?')
     ->modify(function ($item) {
         return $item->is_active ? 'Yes' : 'No';
     });
@@ -22,7 +22,7 @@ $column->add('is_active', 'Is Visible?')
 
 ## Title
 ```php
-$column->add('column_name_in_table')->title('Nice column name');
+$column->add('column_name')->title('Column title');
 ```
 
 ## Translatable
@@ -34,7 +34,7 @@ NOTE: You need to specify additional method for Table relations(['translations']
 
 ***
 
-## Available methods for Table
+## Available methods for Tables
 
 ## Actions
 create, edit, delete
