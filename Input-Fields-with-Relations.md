@@ -46,3 +46,6 @@ $set->belongsTo(Article::class)
 ```php
 $set->belongsToMany('menuItems', 'Menu items');
 ```
+
+***
+[Available Methods for Fields ➜](https://github.com/laradium/laradium/wiki/Available-Methods-for-Fields)
