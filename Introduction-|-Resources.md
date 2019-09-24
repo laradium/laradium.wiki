@@ -8,4 +8,7 @@ The resource class provides you with two methods:
 
 `table()`: lets you modify the table that will display records from this resource.
 
+
+***
+
 For setting up a resource see [Usage ➜](https://github.com/laradium/laradium/wiki/Usage)
