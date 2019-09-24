@@ -1,18 +1,18 @@
 ## Add
 The `->add()` method creates table columns and it takes in two arguments - a column name which corresponds to the resource model column and an optional column title.
 ```php
-$column->add('email', 'User\'s email address');
+$column->add('email', 'Email address');
 ```
 
 ## Title
 A column title can also be specified with the `->title()` method.
-```
-$column->add('email')->title('User\'s email address');
+```php
+$column->add('email')->title('Email address');
 ```
 
 ## Editable
 The `->editable()` method allows users to edit column values directly from the table.
-```
+```php
 $column->add('title', 'Post Title')->editable();
 ```
 
