@@ -48,3 +48,7 @@ Class TaskResource extends AbstractResource
 ```
 
 Two methods will be created for you: `resource()` and `table()`.
+
+
+***
+[Examples ➜](#)
