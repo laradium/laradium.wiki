@@ -9,7 +9,7 @@
 * [Introduction](#)
 * [Usage](https://github.com/laradium/laradium/wiki/Resources-%7C-Usage)
 * [Examples](#)
-    * [Input Fields](#)
+    * [Input Fields](https://github.com/laradium/laradium/wiki/Input-Fields)
     * [Input Fields with Relations](#)
 
 ### Tables
