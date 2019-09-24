@@ -1,5 +1,5 @@
 ### Getting started
-* [Introduction](#)
+* [Introduction](https://github.com/laradium/laradium/wiki/Introduction)
 * [Installation](#)
 * [Configuration](#)
 * [Upgrade guide](#)
