@@ -43,7 +43,8 @@ You should be up and running.
 
     http://your-domain.com/admin
 
-**Default credentials** (can be changed in config file):
+**Default credentials** 
+(can be changed in `confg/laradium.php`):
 
     email:    admin@laradium.com
     password: laradium2018
