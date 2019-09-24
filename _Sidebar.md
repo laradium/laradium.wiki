@@ -11,6 +11,7 @@
 * [Examples](#)
     * [Input Fields](https://github.com/laradium/laradium/wiki/Input-Fields)
     * [Input Fields with Relations](https://github.com/laradium/laradium/wiki/Input-Fields-with-Relations)
+    * [Other](#)
 
 ### Tables
 * [Introduction](#)
