@@ -34,3 +34,7 @@ Make field translatable
 ```php
 $set->text('field')->translatable();
 ```
+
+
+***
+[Custom routes ➜](https://github.com/laradium/laradium/wiki/Custom-Routes)
