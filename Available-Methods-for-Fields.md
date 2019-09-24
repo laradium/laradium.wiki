@@ -17,15 +17,17 @@ $set->text('field')->col(6);
 ```
 
 ## `options()`
-Pass options to the `select` field
+Pass an array with `key => value` options to the `select` field
 ```php
-$set->select('field')->options([
-    'key' => 'value'
+$set->select('languages')->options([
+    'en' => 'English',
+    'fr' => 'French',
+    'es' => 'Spanish'
 ]);
 ```
 
 ## `rules()`
-Specify validation rules for the field using Laravel's validation rules.
+Specify validation rules for the field using [Laravel's validation rules](https://laravel.com/docs/5.8/validation#available-validation-rules).
 ```php
 $set->text('field')->rules('required|min:1|max:255');
 ```
