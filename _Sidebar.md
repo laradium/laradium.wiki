@@ -19,6 +19,9 @@
 * [Usage](#)
 * [Examples](https://github.com/laradium/laradium/wiki/Examples)
 
+### Translations
+* [Usage]()
+
 ### Advanced
 * [Interface Builder](#)
     * [Introduction](#)
