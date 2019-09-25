@@ -20,7 +20,7 @@
 * [Examples](https://github.com/laradium/laradium/wiki/Examples)
 
 ### Translations
-* [Usage]()
+* [Usage](https://github.com/laradium/laradium/wiki/Usage-%7C-Translations)
 
 ### Advanced
 * [Interface Builder](#)
