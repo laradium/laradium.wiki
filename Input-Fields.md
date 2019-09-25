@@ -2,10 +2,27 @@
 ```php
 $set->text('name')->rules('required')->translatable();
 ```
+
+## Number
+```php
+$set->number('amount')->rules('required');
+```
+
+## Textarea
+```php
+$set->text('description')->rules('required')->translatable();
+```
+
 ## WYSIWYG
 ```php
 $set->wysiwyg('name')->rules('required')->translatable();
 ```
+## Code
+Renders a code editor.
+```php
+$set->code('code_example');
+```
+
 ## Email
 ```php
 $set->email('email')->rules('required|email');
@@ -19,6 +36,22 @@ $set->password('password_confirmation');
 ```php
 $set->boolean('is_active');
 ```
+
+## Hidden
+```php
+$set->hidden('comment_id');
+```
+
+## Radio
+```php
+$set->radio('size')->options([
+    'small'       => 'S',
+    'medium'      => 'M',
+    'large'       => 'L',
+    'extra-large' => 'XXL'
+]);
+```
+
 ## Select
 Creates a select field populated with values set in the `->options()` method. `->options()` takes in an array of key => value items.
 ```php
