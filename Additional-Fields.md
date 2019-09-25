@@ -66,5 +66,6 @@ $set->tab('Items')->fields(function (FieldSet $set) {
 });
 ```
 
-
+***
+[Tables](https://github.com/laradium/laradium/wiki/Introduction-%7C-Tables)
 
