@@ -82,3 +82,6 @@ NOTE: You need to add the `->relations(['translations'])` method to enable eager
 ```php
 ->additionalView('laradium-content::admin.pages.index-top', compact('channels'));
 ```
+
+***
+[Translations ➜](https://github.com/laradium/laradium/wiki/Usage-%7C-Translations)
