@@ -119,8 +119,4 @@ Add new disk to `config/filesystems.php`
 ```
 
 ***
-[Tables ➜](https://github.com/laradium/laradium/wiki/Introduction-%7C-Tables)
-
-
-***
-[Input Fields with Relations ➜](https://github.com/laradium/laradium/wiki/Input-Fields-with-Relations)
+[Fields with Relations ➜](https://github.com/laradium/laradium/wiki/Fields-with-Relations)
