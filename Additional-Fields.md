@@ -1,0 +1,27 @@
+## Block
+Creates a separate block element that groups defined input fields.
+```php
+$set->block(12)->fields(function (FieldSet $set) {
+        $set->text('title')->translatable()->rules('min:3');
+        $set->textarea('description')->translatable()->rules('min:3');
+    });
+```
+
+## Button
+```php
+$set->button('Send');
+```
+
+## Col
+```php
+$set->block(12)->fields(function (FieldSet $set) {
+    $set->col(6)->fields(function(Fieldset $set) {
+        $set->text('name');
+    });
+```
+
+## Link
+```php
+$set->link('Google', 'https://www.google.com');
+```
+
