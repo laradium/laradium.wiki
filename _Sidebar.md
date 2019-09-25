@@ -12,7 +12,7 @@
     * [Fields with Relations](https://github.com/laradium/laradium/wiki/Fields-with-Relations)
     * [Available Methods for Fields](https://github.com/laradium/laradium/wiki/Available-Methods-for-Fields)
     * [Elements](#)
-    * [Additional Fields](#)
+    * [Additional Fields](https://github.com/laradium/laradium/wiki/Additional-Fields)
 
 ### Tables
 * [Introduction](https://github.com/laradium/laradium/wiki/Introduction-%7C-Tables)
