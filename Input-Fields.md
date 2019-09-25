@@ -20,6 +20,7 @@ $set->password('password_confirmation');
 $set->boolean('is_active');
 ```
 ## Select
+Creates a select field populated with values set in the `->options()` method. `->options()` takes in an array of key => value items.
 ```php
 $set->select('target')
     ->options([
@@ -28,6 +29,19 @@ $set->select('target')
     ])
     ->rules('required');
 ```
+
+## Select2
+`->select2()` renders a searchable select list.
+```php
+$set->hasOne('role')->fields(function (FieldSet $set) {
+    $set->select2('user_role')
+        ->label('User Role')
+        ->source(route('user.roles'))
+        ->dataProperty('')
+        ->textField('role')
+        ->col(6);
+```
+
 ## Date
 ```php
 $set->date('starts_at')->rules('date_format:Y-m-d');
