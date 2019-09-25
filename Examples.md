@@ -39,10 +39,6 @@ $column->add('title')->translatable();
 
 NOTE: You need to specify an additional method for Table relations(['translations']) to enable eager loading and improve performance.
 
-***
-
-## Available methods for Tables
-
 ## Actions
 The `->actions()` method takes in an array of actions that are displayed as buttons in an action column.
 Available actions: `create`, `edit` and `delete`.
