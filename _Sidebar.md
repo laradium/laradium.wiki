@@ -8,9 +8,11 @@
 * [Introduction](https://github.com/laradium/laradium/wiki/Introduction-%7C-Resources)
 * [Usage](https://github.com/laradium/laradium/wiki/Usage)
 * [Examples](#)
-    * [Input Fields](https://github.com/laradium/laradium/wiki/Input-Fields)
-    * [Input Fields with Relations](https://github.com/laradium/laradium/wiki/Input-Fields-with-Relations)
+    * [Basic Fields](https://github.com/laradium/laradium/wiki/Input-Fields)
+    * [Fields with Relations](https://github.com/laradium/laradium/wiki/Input-Fields-with-Relations)
     * [Available Methods for Fields](https://github.com/laradium/laradium/wiki/Available-Methods-for-Fields)
+    * [Elements](#)
+    * [Additional Fields](#)
 
 ### Tables
 * [Introduction](https://github.com/laradium/laradium/wiki/Introduction-%7C-Tables)
