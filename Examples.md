@@ -46,7 +46,7 @@ The `->new()` method needs to be applied to create a custom table column.
 The `->modify()` method needs to be added in order to return custom data.
 ```php
 return (new Table)->make(function (ColumnSet $column) {
-    $column->add('country.name') // country = relation name, name = column from the country model
+    $column->add('country.name') // relation name.column from the country model
         ->modify(function ($municipality) {
             return $municipality->country->name;
         })->new();
