@@ -25,3 +25,5 @@ $set->block(12)->fields(function (FieldSet $set) {
 $set->link('Google', 'https://www.google.com');
 ```
 
+***
+[Additional Fields](https://github.com/laradium/laradium/wiki/Additional-Fields)
