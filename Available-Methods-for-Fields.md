@@ -40,4 +40,4 @@ $set->text('occupation')->translatable();
 
 
 ***
-[Custom routes ➜](https://github.com/laradium/laradium/wiki/Custom-Routes)
+[Elements ➜](https://github.com/laradium/laradium/wiki/Elements)
