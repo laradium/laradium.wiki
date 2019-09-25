@@ -31,6 +31,20 @@ $column->add('is_active', 'Is Post Published?')
     })->new();
 ```
 
+## Raw
+`->raw()` renders html tags in table columns. This method is useful to display a list of items, anchor tags etc. 
+
+Use `->modify()` to return a custom blade template with the necessary html tags and add the `->render()` and `->raw() methods.
+```php
+$column->add('permissions')
+        ->modify(function($role) {
+            return view('admin.roles.permission-list', [
+                'role' => $role
+            ])->render();
+        })
+        ->raw();
+```
+
 ## Actions
 The `->actions()` method takes in an array of actions that are displayed as buttons in an action column.
 Available actions: `create`, `edit` and `delete`.
