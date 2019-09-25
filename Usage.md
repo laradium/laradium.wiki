@@ -51,4 +51,4 @@ Two methods will be created for you: `resource()` and `table()`.
 
 
 ***
-[Examples ➜](#)
+[Examples ➜](https://github.com/laradium/laradium/wiki/Basic-Fields)
