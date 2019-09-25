@@ -31,14 +31,6 @@ $column->add('is_active', 'Is Post Published?')
     })->new();
 ```
 
-## Translatable
-The `->translatable()` method allows users to add the same value in different languages.
-```php
-$column->add('title')->translatable();
-```
-
-NOTE: You need to specify an additional method for Table relations(['translations']) to enable eager loading and improve performance.
-
 ## Actions
 The `->actions()` method takes in an array of actions that are displayed as buttons in an action column.
 Available actions: `create`, `edit` and `delete`.
@@ -63,6 +55,14 @@ return (new Table)->make(function (ColumnSet $column) {
         'country'
     ]);
 ```
+
+## Translatable
+The `->translatable()` method allows users to add the same value in different languages.
+```php
+$column->add('title')->translatable();
+```
+
+NOTE: You need to add the `->relations(['translations'])` method to enable eager loading and improve performance.
 
 ## Additional view which will be included above the table
 ```php
