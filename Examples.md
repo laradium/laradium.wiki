@@ -16,13 +16,19 @@ The `->editable()` method allows users to edit column values directly from the t
 $column->add('title', 'Post Title')->editable();
 ```
 
+## New
+Adds a custom table column. Needs to be used with `->modify()` in order to return custom data.
+```php
+$column->add('info', 'Additional Info')->new();
+```
+
 ## Modify
-Allows you to modify column data output.
+Allows you to modify column data output or return custom data.
 ```php
 $column->add('is_active', 'Is Post Published?')
     ->modify(function ($item) {
         return $item->is_active ? 'Yes' : 'No';
-    });
+    })->new();
 ```
 
 ## Translatable
@@ -45,8 +51,21 @@ Available actions: `create`, `edit` and `delete`.
 ```
 
 ## Relations
+To add data from a model relation, use the `->relations()` method along with `->modify()` and `->new()`.
+
+The `->new()` method needs to be applied to create a custom table column.
+
+The `->modify()` method needs to be added in order to return custom data.
 ```php
-->relations(['translations'])
+return (new Table)->make(function (ColumnSet $column) {
+    $column->add('country.name') // country = relation name, name = column from the country model
+        ->modify(function ($municipality) {
+            return $municipality->country->name;
+        })->new();
+})
+    ->relations([
+        'country'
+    ]);
 ```
 
 ## Additional view which will be included above the table
