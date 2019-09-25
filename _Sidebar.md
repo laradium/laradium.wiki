@@ -9,7 +9,7 @@
 * [Usage](https://github.com/laradium/laradium/wiki/Usage)
 * [Examples](#)
     * [Basic Fields](https://github.com/laradium/laradium/wiki/Basic-Fields)
-    * [Fields with Relations](https://github.com/laradium/laradium/wiki/Input-Fields-with-Relations)
+    * [Fields with Relations](https://github.com/laradium/laradium/wiki/Fields-with-Relations)
     * [Available Methods for Fields](https://github.com/laradium/laradium/wiki/Available-Methods-for-Fields)
     * [Elements](#)
     * [Additional Fields](#)
