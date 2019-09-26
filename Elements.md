@@ -8,6 +8,12 @@ $set->link('Google', 'https://www.google.com');
 $set->button('Send');
 ```
 
+## Save Buttons
+Renders `Save` and `Save and Return` buttons for the resource.
+```php
+$set->saveButtons();
+```
+
 ## Block
 Creates a separate block element that groups defined input fields.
 ```php
