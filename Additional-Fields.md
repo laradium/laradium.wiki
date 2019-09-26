@@ -66,6 +66,28 @@ $set->tab('Items')->fields(function (FieldSet $set) {
 });
 ```
 
+## Table
+```php
+/**
+* @return Table
+*/
+public function table()
+    {
+        return (new Table)->make(function (ColumnSet $column) {
+            $column->add('name');
+            $column->add('is_default')->modify(function ($country) {
+                return $country->is_default ? 'Yes' : 'No';
+        });
+    });
+}
+```
+```php
+return (new Resource)->make(function (FieldSet $set) {
+    $set->table($this->table()
+        ->url($this->getAction('data-table'))
+    );
+```
+
 ***
 [Tables ➜](https://github.com/laradium/laradium/wiki/Introduction-%7C-Tables)
 
