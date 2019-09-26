@@ -1,3 +1,13 @@
+## Link
+```php
+$set->link('Google', 'https://www.google.com');
+```
+
+## Button
+```php
+$set->button('Send');
+```
+
 ## Block
 Creates a separate block element that groups defined input fields.
 ```php
@@ -7,9 +17,12 @@ $set->block(12)->fields(function (FieldSet $set) {
     });
 ```
 
-## Button
+## Row
 ```php
-$set->button('Send');
+$set->row(function(FieldSet $set) {
+    $set->text('test')->col(4);
+    $set->email('email')->col(4);
+});
 ```
 
 ## Col
@@ -18,11 +31,6 @@ $set->block(12)->fields(function (FieldSet $set) {
     $set->col(6)->fields(function(Fieldset $set) {
         $set->text('name');
     });
-```
-
-## Link
-```php
-$set->link('Google', 'https://www.google.com');
 ```
 
 ***
