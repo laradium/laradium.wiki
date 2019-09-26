@@ -1,12 +1,19 @@
 ## Link
 ```php
-$set->link('Google', 'https://www.google.com');
+$set->link('Google', 'https://www.google.com')
+    ->attr([
+        'target' => '_blank'
+    ]);
 ```
+Renders an `<a href="https://www.google.com">Google</a>` element.
 
 ## Button
 ```php
-$set->button('Send');
+$set->button('Send')->attr([
+    'class' => 'btn btn-success
+]);
 ```
+Renders a `<button>Send</button>` element. 
 
 ## Save Buttons
 Renders `Save` and `Save and Return` buttons for the resource.
