@@ -1,17 +1,20 @@
 ## Text
 ```php
-$set->text('name')->rules('required')->translatable();
+$set->text('title')->rules('required')->translatable();
 ```
+Renders an `<input type="text" name="title">` element with the given name attribute.
 
 ## Number
 ```php
 $set->number('amount')->rules('required');
 ```
+Renders an `<input type="number" name="amount">` element with the given name attribute.
 
 ## Textarea
 ```php
 $set->text('description')->rules('required')->translatable();
 ```
+Renders a `<textarea name="description">` element with the given name attribute.
 
 ## WYSIWYG
 ```php
