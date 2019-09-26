@@ -1,9 +1,3 @@
-## Save Buttons
-Renders `Save` and `Save and Return` buttons.
-```php
-$set->saveButtons();
-```
-
 ## Form Submit
 Adds a save button to a Laradium form.
 
