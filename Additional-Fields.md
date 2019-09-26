@@ -40,7 +40,7 @@ private function reportsForm($model): Form
 ```
 
 ## Tree
-Takes one arguments - name of the model relation.
+Takes one argument - name of the model relation.
 ```php
 $set->tree('items')->fields(function (FieldSet $set) {
     $set->text('name')->col(6);
