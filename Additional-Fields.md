@@ -17,7 +17,7 @@ $set->formSubmit('report-form')->attributes([
 ```php
 private function reportsForm($model): Form
 {
-   $url = $route('reports.store');
+    $url = $route('reports.store');
     $method = 'post';
 
     return (new Form('report-form'))
@@ -37,6 +37,42 @@ private function reportsForm($model): Form
         ->url($url)
         ->method($method);
 }
+```
+
+## Tree
+Takes one arguments - name of the model relation.
+```php
+$set->tree('items')->fields(function (FieldSet $set) {
+    $set->text('name')->col(6);
+});
+```
+
+## Charts
+`->charts()` displays given data in a chart.
+Available chart types: `bar`, `bubble`, `doughnut`, `line`, `pie`, `polarArea`, `radar` and `scatter`
+
+```php
+$set->charts()
+    ->attributes([
+        'style' => [
+            'height' => '200px'
+        ],
+        'class' => 'align-items-center mb-4'
+    ])
+    ->doughnut([
+        'label'           => 'Colors',
+        'backgroundColor' => [
+            '#e06666',
+            '#19AB8A',
+            '#f3e165'
+        ]
+    ])
+    ->data([12, 45, 32])
+    ->labels([
+        'Red',
+        'Green',
+        'Yellow'
+    ]);
 ```
 
 ## Breadcrumbs
