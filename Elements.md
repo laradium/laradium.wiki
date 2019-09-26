@@ -33,5 +33,15 @@ $set->block(12)->fields(function (FieldSet $set) {
     });
 ```
 
+## Tab
+Group content under tabs for better UI.
+
+```php
+$set->tab('Tab title')->fields(function (FieldSet $set) {
+    $set->text('title');
+    $set->textarea('description');
+});
+```
+
 ***
 [Additional Fields](https://github.com/laradium/laradium/wiki/Additional-Fields)
