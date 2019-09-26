@@ -1,7 +1,42 @@
-## SaveButtons
+## Save Buttons
 Renders `Save` and `Save and Return` buttons.
 ```php
 $set->saveButtons();
+```
+
+## Form Submit
+Adds a save button to a Laradium form.
+
+```php
+$set->formSubmit('report-form')->attributes([
+    'class' => 'btn btn-primary'
+]);
+```
+
+## Form
+```php
+private function reportsForm($model): Form
+    {
+        $url = $route('reports.store');
+        $method = 'post';
+
+        return (new Form('report-form'))
+            ->model($model)
+            ->returnUrl($this->getAction())
+            ->fields(function (FieldSet $set) {
+                $set->select('report')->rules('required|max:191')->col(4);
+                $set->time('time')->rules('required')->col(4);
+                $set->textarea('recipients')->attr([
+                    'rows' => 5
+                ])->rules('required');
+
+                $set->formSubmit('report-form')->attributes([
+                    'class' => 'btn btn-primary'
+                ]);
+            })
+            ->url($url)
+            ->method($method);
+    }
 ```
 
 ## Breadcrumbs
