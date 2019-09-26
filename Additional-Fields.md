@@ -49,6 +49,7 @@ $set->tree('items')->fields(function (FieldSet $set) {
 
 ## Charts
 `->charts()` displays given data in a chart.
+
 Available chart types: `bar`, `bubble`, `doughnut`, `line`, `pie`, `polarArea`, `radar` and `scatter`
 
 ```php
