@@ -1,20 +1,22 @@
 ## Text
+Renders an `<input type="text" name="title">` element with the given name attribute.
+
 ```php
 $set->text('title')->rules('required')->translatable();
 ```
-Renders an `<input type="text" name="title">` element with the given name attribute.
+
 
 ## Number
+Renders an `<input type="number" name="amount">` element with the given name attribute.
 ```php
 $set->number('amount')->rules('required');
 ```
-Renders an `<input type="number" name="amount">` element with the given name attribute.
 
 ## Textarea
+Renders a `<textarea name="description">` element with the given name attribute.
 ```php
 $set->text('description')->rules('required')->translatable();
 ```
-Renders a `<textarea name="description">` element with the given name attribute.
 
 ## WYSIWYG
 Renders a rich text editor.
@@ -28,28 +30,29 @@ $set->code('code_example');
 ```
 
 ## Email
+Renders an `<input type=email name="email">` element.
 ```php
 $set->email('email')->rules('required|email');
 ```
-Renders an `<input type=email name="email">` element.
+
 ## Password
+Renders a `<input type="password" name="password"> element.
 ```php
 $set->password('password')->rules('required|confirmed|min:3|max:36');
 $set->password('password_confirmation');
 ```
-Renders a `<input type="password" name="password"> element.
 
 ## Boolean
+Renders an `<input type="checkbox" name="is_active">` element.
 ```php
 $set->boolean('is_active');
 ```
-Renders an `<input type="checkbox" name="is_active">` element.
 
 ## Hidden
+Renders an `<input type="hidden" name="comment_id">` element.
 ```php
 $set->hidden('comment_id');
 ```
-Renders an `<input type="hidden" name="comment_id">` element.
 
 ## Radio
 Renders a list of radio buttons with the values specified in the `options()` method. Values need to be passed as an array of key => value pairs.
@@ -86,23 +89,28 @@ $set->hasOne('role')->fields(function (FieldSet $set) {
 ```
 
 ## Date
+Creates a date picker widget.
 ```php
 $set->date('starts_at')->rules('date_format:Y-m-d');
 ```
 ## Time
+Creates a time picker widget.
 ```php
 $set->time('starts_at')->rules('date_format:H:i');
 ```
 ## DateTime
+Creates a dateTime picker widget.
 ```php
-$set->datetime('starts_at')->rules('date_format:Y-m-d H:i');
+$set->dateTime('starts_at')->rules('date_format:Y-m-d H:i');
 ```
 ## Color
+Renders a color picker widget.
 ```php
 $set->color('color');
 ```
 
 ## File
+Creates a file upload button.
 ```php
 $set->file('image');
 ```
