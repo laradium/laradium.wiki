@@ -36,7 +36,7 @@ $set->email('email')->rules('required|email');
 ```
 
 ## Password
-Renders a `<input type="password" name="password"> element.
+Renders a `<input type="password" name="password">` element.
 ```php
 $set->password('password')->rules('required|confirmed|min:3|max:36');
 $set->password('password_confirmation');
