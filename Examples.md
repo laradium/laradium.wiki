@@ -78,6 +78,18 @@ $column->add('title')->translatable();
 
 NOTE: You need to add the `->relations(['translations'])` method to enable eager loading and improve performance.
 
+## Not Searchable
+By default all columns are searchable. If you wish to disable this feature on a column, add the `->notSearchable()` method.
+```php
+$column->add('image')->image()->notSearchable();
+```
+## Not Sortable
+By default all table columns come with a button for sorting records. You can disable this button on a specific column by adding the `->notSortable()` method.
+```php
+$column->add('image')->image()->notSortable();
+```
+
+
 ## Additional view which will be included above the table
 ```php
 ->additionalView('laradium-content::admin.pages.index-top', compact('channels'));
