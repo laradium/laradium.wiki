@@ -17,6 +17,7 @@ $set->text('description')->rules('required')->translatable();
 Renders a `<textarea name="description">` element with the given name attribute.
 
 ## WYSIWYG
+Renders a rich text editor.
 ```php
 $set->wysiwyg('name')->rules('required')->translatable();
 ```
@@ -30,22 +31,28 @@ $set->code('code_example');
 ```php
 $set->email('email')->rules('required|email');
 ```
+Renders an `<input type=email name="email">` element.
 ## Password
 ```php
 $set->password('password')->rules('required|confirmed|min:3|max:36');
 $set->password('password_confirmation');
 ```
+Renders a `<input type="password" name="password"> element.
+
 ## Boolean
 ```php
 $set->boolean('is_active');
 ```
+Renders an `<input type="checkbox" name="is_active">` element.
 
 ## Hidden
 ```php
 $set->hidden('comment_id');
 ```
+Renders an `<input type="hidden" name="comment_id">` element.
 
 ## Radio
+Renders a list of radio buttons with the values specified in the `options()` method. Values need to be passed as an array of key => value pairs.
 ```php
 $set->radio('size')->options([
     'small'       => 'S',
