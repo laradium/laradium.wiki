@@ -30,7 +30,7 @@ $set->code('code_example');
 ```
 
 ## Email
-Renders an `<input type=email name="email">` element.
+Renders an `<input type="email "name="email">` element.
 ```php
 $set->email('email')->rules('required|email');
 ```
