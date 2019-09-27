@@ -33,6 +33,13 @@ private function reportsForm($model): Form
 }
 ```
 
+## CRUD
+```php
+$set->block(12)->fields(function (FieldSet $set) {
+    $set->crud($this->reportsForm());
+});
+```
+
 ## Tree
 Takes one argument - name of the model relation.
 ```php
