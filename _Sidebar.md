@@ -11,6 +11,7 @@
     * [Available Methods for Fields](https://github.com/laradium/laradium/wiki/Available-Methods-for-Fields)
     * [Elements](https://github.com/laradium/laradium/wiki/Elements)
     * [Additional Fields](https://github.com/laradium/laradium/wiki/Additional-Fields)
+    * [Custom Fields](https://github.com/laradium/laradium/wiki/Custom-Fields)
 
 ### Tables
 * [Introduction](https://github.com/laradium/laradium/wiki/Introduction-%7C-Tables)
